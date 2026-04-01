@@ -1,0 +1,10 @@
+Hello, how are you?
+I am learning English with artificial intelligence.
+This project uses embeddings to find relevant information.
+The chatbot can answer questions based on context.
+Artificial Intelligence can improve language learning.
+Practice speaking every day to improve fluency.
+Consistency is the key to mastering a new language.
+Mistakes are part of the learning process.
+Listening and speaking are essential skills.
+Technology can accelerate the learning process.
